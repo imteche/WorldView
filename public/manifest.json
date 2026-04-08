@@ -1,0 +1,19 @@
+{
+  "name": "WorldView OSINT Command Center",
+  "short_name": "WorldView",
+  "description": "4D geospatial OSINT visualization platform — real-time multi-layer intelligence fusion on a 3D globe",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a0e17",
+  "theme_color": "#3b82f6",
+  "orientation": "landscape",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ],
+  "categories": ["security", "intelligence", "maps"],
+  "lang": "en"
+}
