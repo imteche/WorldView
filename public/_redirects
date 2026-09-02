@@ -1,0 +1,9 @@
+# Netlify redirects. Replaces the vite dev-only server.proxy, which is
+# absent from the production build. status 200 = server-side proxy, so the
+# browser never issues a cross-origin request and CORS never applies.
+
+/api/opensky/*    https://opensky-network.org/api/:splat    200!
+/api/celestrak/*  https://celestrak.org/:splat              200!
+
+# SPA fallback - must stay last.
+/*                /index.html                               200
